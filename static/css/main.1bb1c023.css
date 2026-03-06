@@ -1,0 +1,221 @@
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  margin: 0;
+}
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, Courier New, monospace;
+}
+@font-face {
+  font-family: Comic;
+  src: url(/static/media/Comic.acf4b7e829f1fcdc78d4.ttf);
+}
+.App {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+.bg,
+.run {
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%;
+}
+.run {
+  margin-bottom: 2vw;
+  margin-top: 1vw;
+}
+.header {
+  margin-bottom: 22vw;
+  margin-top: 13vw;
+}
+.header,
+.main {
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%;
+}
+.main {
+  margin-bottom: 12vw;
+}
+.container {
+  position: relative;
+  width: 100%;
+}
+.title {
+  -webkit-text-stroke-width: 0.3vw;
+  -webkit-text-stroke-color: #000;
+  color: #fff;
+  font-family: Impact, Haettenschweiler, Arial Narrow Bold, sans-serif;
+  font-size: 10vw;
+  margin-top: 12.5vw;
+  text-align: center;
+}
+.ca,
+.title {
+  position: absolute;
+  width: 100%;
+}
+.ca {
+  font-size: 2.99vw;
+  text-align: center;
+}
+.heh {
+  margin-top: 110vw;
+}
+.heh,
+.nooo {
+  font-size: 2.8vw;
+  position: absolute;
+  text-align: center;
+  width: 100%;
+}
+.nooo {
+  margin-top: 452.5vw;
+}
+.party {
+  color: red;
+  font-size: 2.8vw;
+  font-size: 8vw;
+  margin-top: 273vw;
+  text-decoration: none;
+}
+.party,
+.soysoy {
+  font-family: Comic;
+  position: absolute;
+  text-align: center;
+  width: 100%;
+}
+.soysoy {
+  color: #00de00;
+  font-size: 4vw;
+  font-weight: 800;
+  letter-spacing: 2vw;
+  margin-top: 632vw;
+}
+.archive {
+  color: blue;
+  font-family: Comic;
+  font-size: 2.8vw;
+  font-size: 8vw;
+  margin-top: 808vw;
+}
+.archive,
+.icame {
+  position: absolute;
+  text-align: center;
+  width: 100%;
+}
+.icame {
+  font-size: 2.5vw;
+  margin-top: 990.5vw;
+}
+.copypasta {
+  color: red;
+  font-family: Comic;
+  font-size: 2.8vw;
+  font-size: 8vw;
+  margin-top: 1372vw;
+  text-align: center;
+  width: 100%;
+}
+.copypasta,
+.jupiter {
+  position: absolute;
+  text-decoration: none;
+}
+.jupiter {
+  background-color: #000;
+  border-radius: 2vw;
+  color: #fff;
+  font-size: 4vw;
+  margin-left: 41.5vw;
+  margin-top: 30vw;
+  padding: 3vw 6vw;
+}
+.jupiter,
+.juptier:hover {
+  cursor: pointer;
+}
+.cmc {
+  background-color: blue;
+  margin-left: 4.25vw;
+  padding: 1.5vw 3vw;
+}
+.cg,
+.cmc {
+  border-radius: 0.75vw;
+  color: #fff;
+  cursor: pointer;
+  font-size: 3.5vw;
+  margin-top: 98vw;
+  position: absolute;
+  text-decoration: none;
+}
+.cg {
+  background-color: #5cc73c;
+  margin-left: 66.5vw;
+  padding: 1.5vw 5.5vw;
+}
+.icon {
+  height: 8vw;
+}
+.footer {
+  color: #00de00;
+  font-size: 2.5vw;
+  font-weight: 800;
+  margin: 1vw 9.5vw 2vw;
+  text-align: center;
+  width: 80%;
+}
+.links {
+  font-size: 6vw;
+  font-weight: 600;
+  margin-left: 43.25vw;
+  margin-top: 61vw;
+  position: absolute;
+}
+.i1container {
+  margin-left: 40.5vw;
+}
+.i1container,
+.i2container {
+  margin-top: 73vw;
+  position: absolute;
+}
+.i2container {
+  margin-left: 53vw;
+}
+.i3container {
+  margin-left: 40.5vw;
+}
+.i3container,
+.i4container {
+  margin-top: 85vw;
+  position: absolute;
+}
+.i4container {
+  margin-left: 53vw;
+}
+.i5container {
+  margin-left: 40.5vw;
+}
+.i5container,
+.i6container {
+  margin-top: 97vw;
+  position: absolute;
+}
+.i6container {
+  margin-left: 53vw;
+}
+video {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+/*# sourceMappingURL=main.1bb1c023.css.map*/
